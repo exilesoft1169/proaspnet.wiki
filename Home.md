@@ -9,6 +9,8 @@ return an **HttpUnauthorizedResult**, we force the user to log in. These objects
 
 action results, and they are all derived from the **ActionResult **class. The action result system lets us
 
-encapsulate and reuse common responses in actions. We’ll tell you more about them and show some
+encapsulate and reuse common responses in actions. 
 
-complex uses as we move through the book.
+One way to pass data from the controller to the view is by using the ViewBag object, which is a
+
+member of the Controller base class.
