@@ -11,6 +11,6 @@ action results, and they are all derived from the **ActionResult **class. The ac
 
 encapsulate and reuse common responses in actions. 
 
-One way to pass data from the controller to the view is by using the ViewBag object, which is a
+One way to pass data from the controller to the view is by using the **ViewBag **object, which is a
 
-member of the Controller base class.
+member of the Controller base class.ViewBag is a dynamic object .
