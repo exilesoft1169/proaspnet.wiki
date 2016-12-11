@@ -27,5 +27,20 @@ property, like this:
 <input id="Phone" name="Phone" type="text" value="" />
 
 
+@using (Html.BeginForm()) {
+
+...form contents go here...
+
+}
+
+Normally, when applied like this, the using statement ensures that an object is disposed of when it
+
+goes out of scope. It is commonly used for database connections, for example, to make sure that they are
+
+closed as soon as a query has completed. (This application of the using keyword is different from the kind
+
+that brings classes in a namespace
+
+
 
 
