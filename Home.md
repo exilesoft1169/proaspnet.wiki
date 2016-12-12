@@ -41,6 +41,8 @@ closed as soon as a query has completed. (This application of the using keyword 
 
 that brings classes in a namespace
 
+make sure every method has the HttpGet and HttpPost attributes
+
 
 
 
