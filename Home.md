@@ -55,5 +55,12 @@ possible values: true, false, and null. The null value will be used if the user 
 causes the Required attribute to report a validation error.
 
 
+helpful—we need to provide the user with
+
+some indication of what the problem is and why we couldn’t accept their form submission. We do this by
+
+using the Html.ValidationSummary helper method
+
+
 
 
