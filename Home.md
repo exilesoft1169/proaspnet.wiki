@@ -44,5 +44,16 @@ that brings classes in a namespace
 make sure every method has the HttpGet and HttpPost attributes
 
 
+As noted earlier, we used a nullable bool for the WillAttend property. We did this so that we could apply
+
+the Required validation attribute. If we used a regular bool, the value we received through model binding could be
+
+only true or false, and we wouldn’t be able to tell if the user had selected a value. A nullable bool has three
+
+possible values: true, false, and null. The null value will be used if the user hasn’t selected a value, and this
+
+causes the Required attribute to report a validation error.
+
+
 
 
