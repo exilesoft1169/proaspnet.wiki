@@ -77,6 +77,20 @@ Value = bool.FalseString}
 }, "Choose an option")
 
 
+To add validations in red color you ave to add the following to Site.css in Content folder and reference it
+
+.field-validation-error {color: #f00;}
+
+.field-validation-valid { display: none;}
+
+.input-validation-error { border: 1px solid #f00; background-color: #fee; }
+
+.validation-summary-errors { font-weight: bold; color: #f00;}
+
+.validation-summary-valid { display: none;}
+
+**<link rel="stylesheet" type="text/css" href="~/Content/Site.css" />**
+
 
 
 
