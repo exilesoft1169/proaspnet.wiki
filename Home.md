@@ -61,6 +61,10 @@ some indication of what the problem is and why we couldn’t accept their form s
 
 using the Html.ValidationSummary helper method
 
+return View("Thanks", guestResponse) will return a different view called thanks.
+
+
+
 
 
 
