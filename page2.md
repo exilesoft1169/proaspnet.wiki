@@ -15,3 +15,5 @@ you can use the system.web.helper webmail class to send emails
                 WebMail.From = "rsvps@example.com";
 
                 WebMail.Send("party-host@example.com", "RSVP Notification",
+
+((Model.WillAttend ?? false) ? "" : "not") the ?? will check whether the value is not null
