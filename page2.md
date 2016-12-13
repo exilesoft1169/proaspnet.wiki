@@ -1,1 +1,1 @@
-<link rel="stylesheet" type="text/css" href="~/Content/Site.css" /> should come in the head of the page
+link rel="stylesheet" type="text/css" href="~/Content/Site.css"  should come in the head of the page
