@@ -89,7 +89,7 @@ To add validations in red color you ave to add the following to Site.css in Cont
 
 .validation-summary-valid { display: none;}
 
-**<link rel="stylesheet" type="text/css" href="~/Content/Site.css" />**
+<link rel="stylesheet" type="text/css" href="~/Content/Site.css" />
 
 
 
