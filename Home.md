@@ -63,6 +63,19 @@ using the Html.ValidationSummary helper method
 
 return View("Thanks", guestResponse) will return a different view called thanks.
 
+Following code is a simple explanation of yes and no selection in a dropdownbox in mvc
+@Html.DropDownListFor(x => x.WillAttend, new[] {
+
+new SelectListItem() {Text = "Yes, I'll be there",
+
+Value = bool.TrueString},
+
+new SelectListItem() {Text = "No, I can't come",
+
+Value = bool.FalseString}
+
+}, "Choose an option")
+
 
 
 
